@@ -31,11 +31,11 @@ I am a third-year B.Tech Information Technology student at SRM Institute of Scie
 
 ## Portfolio features
 
-- Responsive hero, profile, expertise, project gallery, achievements and contact sections.
+- Original responsive hero, profile, expertise, project gallery, achievements and contact sections.
 - Direct resume links and a dynamic public GitHub contribution calendar.
 - Project-specific screenshots, official previews, and clearly labeled illustrations.
 - Accessible navigation, semantic markup and mobile-friendly layouts.
-- Static deployment configuration for Vercel; no build step required.
+- Static deployment configuration for Vercel; no framework, dependencies, or build step required.
 
 ## GitHub contributions
 
@@ -45,7 +45,7 @@ The calendar is generated from public activity by an external chart service. [Vi
 
 ## Technology stack
 
-HTML5 · CSS3 · JavaScript · Bootstrap · GSAP · AOS
+HTML5 · CSS3 · Vanilla JavaScript
 
 ## Getting started
 
@@ -71,8 +71,7 @@ portfolio/
 ├── assets/
 │   ├── css/
 │   ├── images/
-│   ├── js/
-│   └── wenfonts/
+│   └── js/
 ├── vercel.json
 └── README.md
 ```
@@ -83,7 +82,3 @@ portfolio/
 - **GitHub:** [@Saswat545](https://github.com/Saswat545)
 - **LinkedIn:** [Saswat Khandai](https://www.linkedin.com/in/saswat-khandai-417a81388)
 - **Email:** [saswatkhandai@gmail.com](mailto:saswatkhandai@gmail.com)
-
-## Credits
-
-Original portfolio template: [Devender Goud](https://github.com/devendharoff/devendhar-portfolio-minimal). The original README states the template is available for personal and commercial portfolio use. Personalization, project descriptions and original project visuals belong to Saswat Khandai or their respective project teams. Third-party libraries retain their respective licenses.

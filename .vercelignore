@@ -1,0 +1,8 @@
+.freebuff/
+.git/
+.vercel/
+.vscode/
+.idea/
+node_modules/
+*.log
+README.md
