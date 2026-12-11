@@ -6,7 +6,7 @@
 
 A responsive portfolio showcasing my applied AI projects, research, engineering skills, academic achievements, and open-source activity.
 
-[View Resume](https://drive.google.com/file/d/1z31xaWcXn4UinatRatRogN8tfiKspYNe/view?usp=sharing) · [GitHub](https://github.com/Saswat545) · [LinkedIn](https://www.linkedin.com/in/saswat-khandai-417a81388) · [Email](mailto:saswatkhandai@gmail.com)
+[View Resume](https://saswatportfolio.vercel.app/resume) · [GitHub](https://github.com/Saswat545) · [LinkedIn](https://www.linkedin.com/in/saswat-khandai-417a81388) · [Email](mailto:saswatkhandai@gmail.com)
 
 </div>
 
@@ -34,7 +34,7 @@ I am a third-year B.Tech Information Technology student at SRM Institute of Scie
 ## Portfolio features
 
 - Original responsive hero, profile, expertise, project gallery, achievements and contact sections.
-- Direct resume links and a dynamic public GitHub contribution calendar.
+- A directly hosted resume page with PDF download, mobile preview and a dynamic public GitHub contribution calendar.
 - Project-specific screenshots, official previews, and clearly labeled illustrations.
 - Accessible navigation, semantic markup and mobile-friendly layouts.
 - Static deployment configuration for Vercel; no framework, dependencies, or build step required.
@@ -80,7 +80,7 @@ portfolio/
 
 ## Connect
 
-- **Resume:** [View PDF on Google Drive](https://drive.google.com/file/d/1z31xaWcXn4UinatRatRogN8tfiKspYNe/view?usp=sharing)
+- **Resume:** [View and download resume](https://saswatportfolio.vercel.app/resume)
 - **GitHub:** [@Saswat545](https://github.com/Saswat545)
 - **LinkedIn:** [Saswat Khandai](https://www.linkedin.com/in/saswat-khandai-417a81388)
 - **Email:** [saswatkhandai@gmail.com](mailto:saswatkhandai@gmail.com)
@@ -88,3 +88,7 @@ portfolio/
 ## Search visibility
 
 The production homepage uses canonical metadata, Open Graph and X card previews, Schema.org WebSite / ProfilePage / Person structured data, a crawlable sitemap and robots.txt. The Google Search Console ownership file must remain at the site root. After verifying the URL-prefix property, submit the sitemap and request indexing of the homepage. Google controls crawling and ranking.
+
+## Updating the resume
+
+The permanent resume URL is https://saswatportfolio.vercel.app/resume and the PDF is available at https://saswatportfolio.vercel.app/resume/Saswat_Khandai_Resume.pdf. Replace the PDF at `resume/Saswat_Khandai_Resume.pdf` with the updated LaTeX export, regenerate `resume/preview.webp` from the new PDF, and push to `main`. The URLs stay the same.
