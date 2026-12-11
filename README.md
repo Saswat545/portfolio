@@ -12,6 +12,8 @@ A responsive portfolio showcasing my applied AI projects, research, engineering 
 
 ---
 
+[Live portfolio](https://saswatportfolio.vercel.app/)
+
 ## About
 
 I am a third-year B.Tech Information Technology student at SRM Institute of Science and Technology, Ramapuram, Chennai (2024–2028). My interests include reliable AI systems, retrieval-augmented generation, explainable machine learning, and practical ML deployment.
@@ -82,3 +84,7 @@ portfolio/
 - **GitHub:** [@Saswat545](https://github.com/Saswat545)
 - **LinkedIn:** [Saswat Khandai](https://www.linkedin.com/in/saswat-khandai-417a81388)
 - **Email:** [saswatkhandai@gmail.com](mailto:saswatkhandai@gmail.com)
+
+## Search visibility
+
+The production homepage uses canonical metadata, Open Graph and X card previews, Schema.org WebSite / ProfilePage / Person structured data, a crawlable sitemap and robots.txt. The Google Search Console ownership file must remain at the site root. After verifying the URL-prefix property, submit the sitemap and request indexing of the homepage. Google controls crawling and ranking.
